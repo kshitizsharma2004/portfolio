@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kshitiz Sharma — Full Stack Developer</title>
+<meta name="description" content="Kshitiz Sharma — Full Stack Developer building with React, Node.js and MongoDB.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function(){
+    try{
+      var saved = localStorage.getItem("ks-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    }catch(e){}
+  })();
+</script>
+</head>
+<body>
+
+<div class="blueprint-grid" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#top" class="nav-mark">KS<span>.</span></a>
+  <nav class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-right">
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+      <span class="theme-icon theme-icon-sun" data-icon="sun"></span>
+      <span class="theme-icon theme-icon-moon" data-icon="moon"></span>
+    </button>
+    <a class="nav-cta" href="#contact">Say hi</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO / SHEET 00 -->
+  <section class="hero">
+    <div class="sheet-tag">
+      <span class="crosshair tl" aria-hidden="true"></span>
+      SHEET 00 — COVER
+    </div>
+    <div class="hero-inner">
+      <h1 class="hero-title">
+        Kshitiz Sharma builds
+        <span class="hero-rotator">
+          <span class="rotator-track" id="rotate-track">
+            <span class="rotator-word is-active">interfaces that work</span>
+            <span class="rotator-word">APIs that scale</span>
+            <span class="rotator-word">products end to end</span>
+            <span class="rotator-word">code people can trust</span>
+          </span>
+        </span>
+      </h1>
+      <p class="hero-sub">
+        B.Tech CE student at ABES Engineering College, shipping full-stack
+        products with the MERN stack — from database schema to the last pixel.
+      </p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">See the work</a>
+        <a href="https://leetcode.com/u/kshitizsharma27/" target="_blank" rel="noopener" class="btn btn-ghost">LeetCode profile ↗</a>
+      </div>
+      <div class="hero-meta">
+        <span>AKTU · EST. 2023</span>
+        <span>BULANDSHAHR, IN</span>
+        <span>CGPA 8.01</span>
+      </div>
+    </div>
+    <div class="hero-code">
+      <div class="code-window">
+        <div class="code-dots"><span></span><span></span><span></span></div>
+        <pre><code><span class="tok-key">const</span> <span class="tok-var">developer</span> <span class="tok-op">=</span> {
+  <span class="tok-prop">name</span>: <span class="tok-str">"Kshitiz Sharma"</span>,
+  <span class="tok-prop">stack</span>: [<span class="tok-str">"React"</span>, <span class="tok-str">"Node"</span>, <span class="tok-str">"MongoDB"</span>],
+  <span class="tok-prop">status</span>: <span class="tok-str">"open to internships"</span>,
+  <span class="tok-prop">learning</span>: <span class="tok-str">"system design"</span>
+};</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / SHEET 01 -->
+  <section id="about" class="section">
+    <div class="sheet-tag"><span class="crosshair tl" aria-hidden="true"></span>SHEET 01 — GENERAL NOTES</div>
+    <div class="about-grid">
+      <p class="about-text">
+        I'm a Computer Engineering student who likes taking a product from an
+        empty repo to something people can actually click through. I care
+        about clean component structure, honest data models, and interfaces
+        that don't make the user think twice. Most of my recent work sits in
+        the MERN stack, with a growing interest in system design and
+        developer tooling.
+      </p>
+      <div class="about-facts">
+        <div class="fact"><span class="fact-num">2+</span><span class="fact-label">Full-stack projects shipped</span></div>
+        <div class="fact"><span class="fact-num">2027</span><span class="fact-label">Expected graduation</span></div>
+        <div class="fact"><span class="fact-num">8.01</span><span class="fact-label">Current CGPA</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS / SHEET 02 -->
+  <section id="skills" class="section">
+    <div class="sheet-tag"><span class="crosshair tl" aria-hidden="true"></span>SHEET 02 — SPECIFICATIONS</div>
+    <div class="spec-grid">
+
+      <div class="spec-card">
+        <div class="spec-head">
+          <span class="spec-icon" data-icon="frontend"></span>
+          <h4>Frontend</h4>
+        </div>
+        <div class="spec-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React.js</span><span>Bootstrap</span><span>Tailwind</span>
+        </div>
+      </div>
+
+      <div class="spec-card">
+        <div class="spec-head">
+          <span class="spec-icon" data-icon="backend"></span>
+          <h4>Backend</h4>
+        </div>
+        <div class="spec-tags">
+          <span>Node.js</span><span>Express.js</span>
+        </div>
+      </div>
+
+      <div class="spec-card">
+        <div class="spec-head">
+          <span class="spec-icon" data-icon="database"></span>
+          <h4>Database</h4>
+        </div>
+        <div class="spec-tags">
+          <span>MongoDB</span>
+        </div>
+      </div>
+
+      <div class="spec-card">
+        <div class="spec-head">
+          <span class="spec-icon" data-icon="tools"></span>
+          <h4>Tools</h4>
+        </div>
+        <div class="spec-tags">
+          <span>Git</span><span>GitHub</span><span>VS Code</span><span>Postman</span>
+        </div>
+      </div>
+
+      <div class="spec-card spec-card-wide">
+        <div class="spec-head">
+          <span class="spec-icon" data-icon="core"></span>
+          <h4>Core concepts</h4>
+        </div>
+        <div class="spec-tags">
+          <span>Data Structures</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WORK / SHEET 03 -->
+  <section id="work" class="section">
+    <div class="sheet-tag"><span class="crosshair tl" aria-hidden="true"></span>SHEET 03 — FEATURED WORK</div>
+
+    <article class="project">
+      <div class="project-info">
+        <p class="project-eyebrow">Web application · Aug 2026</p>
+        <h3 class="project-title">Employee Management System</h3>
+        <p class="project-desc">
+          A responsive employee record management system built from scratch with
+          HTML, CSS and JavaScript. Handles the full lifecycle of an employee
+          record — add, search, edit and remove — with real-time DOM updates and
+          zero page reloads.
+        </p>
+        <ul class="project-points">
+          <li>Full CRUD workflow across 5+ employee data modules</li>
+          <li>Form validation that cut data-entry errors by 40%</li>
+          <li>Dynamic DOM rendering for instant, reload-free updates</li>
+          <li>Responsive layout tuned for mobile, tablet and desktop</li>
+          <li>Deployed on Vercel, versioned through GitHub</li>
+        </ul>
+        <div class="project-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>CRUD</span><span>Vercel</span>
+        </div>
+        <div class="project-links">
+          <a href="https://empolyee-managment.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Live site ↗</a>
+          <a href="https://github.com/kshitizsharma2004" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">View code ↗</a>
+        </div>
+      </div>
+      <div class="project-visual" aria-hidden="true">
+        <div class="browser-frame">
+          <div class="browser-bar">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-url">empolyee-managment.vercel.app</div>
+          </div>
+          <div class="browser-body">
+            <div class="mock-sidebar">
+              <div class="mock-pill mock-pill-active"></div>
+              <div class="mock-pill"></div>
+              <div class="mock-pill"></div>
+              <div class="mock-pill"></div>
+            </div>
+            <div class="mock-main">
+              <div class="mock-toolbar">
+                <div class="mock-search"></div>
+                <div class="mock-add">+ Add</div>
+              </div>
+              <div class="mock-table">
+                <div class="mock-row mock-row-head"><span></span><span></span><span></span></div>
+                <div class="mock-row"><span></span><span></span><span></span></div>
+                <div class="mock-row"><span></span><span></span><span></span></div>
+                <div class="mock-row"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- EDUCATION / SHEET 04 -->
+  <section id="education" class="section">
+    <div class="sheet-tag"><span class="crosshair tl" aria-hidden="true"></span>SHEET 04 — EDUCATION</div>
+
+    <div class="ruler">
+      <div class="ruler-line" aria-hidden="true"></div>
+
+      <div class="ruler-item">
+        <div class="ruler-tick"></div>
+        <div class="ruler-card">
+          <div class="ruler-card-top">
+            <span class="ruler-date">2023 — 2027</span>
+            <span class="ruler-badge">CGPA 8.01</span>
+          </div>
+          <h4>B.Tech, Computer Engineering</h4>
+          <p>ABES Engineering College · AKTU</p>
+        </div>
+      </div>
+
+      <div class="ruler-item">
+        <div class="ruler-tick"></div>
+        <div class="ruler-card">
+          <div class="ruler-card-top">
+            <span class="ruler-date">2022</span>
+            <span class="ruler-badge">69.2%</span>
+          </div>
+          <h4>Class 12th, CBSE</h4>
+          <p>Nus Public School</p>
+        </div>
+      </div>
+
+      <div class="ruler-item">
+        <div class="ruler-tick"></div>
+        <div class="ruler-card">
+          <div class="ruler-card-top">
+            <span class="ruler-date">2020</span>
+            <span class="ruler-badge">77.6%</span>
+          </div>
+          <h4>Class 10th, CBSE</h4>
+          <p>Nus Public School</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="cert-heading">Certificates &amp; participation</p>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <span class="cert-icon" data-icon="cert"></span>
+        <div>
+          <p class="cert-name">Data Science Basics</p>
+          <p class="cert-org">Infosys</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <span class="cert-icon" data-icon="cert"></span>
+        <div>
+          <p class="cert-name">Generative AI</p>
+          <p class="cert-org">Simplilearn</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <span class="cert-icon" data-icon="cert"></span>
+        <div>
+          <p class="cert-name">Cyber Security Job Simulation</p>
+          <p class="cert-org">Forage</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <span class="cert-icon" data-icon="cert"></span>
+        <div>
+          <p class="cert-name">AI Summit Hackathon</p>
+          <p class="cert-org">HCL–GUVI</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / SHEET 05 -->
+  <section id="contact" class="section contact-section">
+    <div class="sheet-tag"><span class="crosshair tl" aria-hidden="true"></span>SHEET 05 — CONTACT</div>
+
+    <div class="contact-panel">
+      <div class="contact-left">
+        <span class="status-chip"><span class="status-dot"></span>Available for internships</span>
+        <h2 class="contact-title">Building something?<br>Let's talk.</h2>
+        <p class="contact-sub">
+          Reach out for full-stack internships, collaborations, or just to talk
+          about a project. I usually reply within a day.
+        </p>
+      </div>
+
+      <div class="contact-right">
+        <button class="tile tile-copy" data-copy="Kshitizs391@gmail.com" type="button">
+          <span class="tile-icon" data-icon="mail"></span>
+          <span class="tile-text">
+            <span class="tile-label">Email</span>
+            <span class="tile-value">Kshitizs391@gmail.com</span>
+          </span>
+          <span class="tile-action" data-icon="copy"></span>
+        </button>
+
+        <button class="tile tile-copy" data-copy="+91 84453 65513" type="button">
+          <span class="tile-icon" data-icon="phone"></span>
+          <span class="tile-text">
+            <span class="tile-label">Phone</span>
+            <span class="tile-value">+91 84453 65513</span>
+          </span>
+          <span class="tile-action" data-icon="copy"></span>
+        </button>
+
+        <a class="tile" href="https://www.linkedin.com/in/kshitiz-sharma" target="_blank" rel="noopener">
+          <span class="tile-icon" data-icon="linkedin"></span>
+          <span class="tile-text">
+            <span class="tile-label">LinkedIn</span>
+            <span class="tile-value">Kshitiz Sharma</span>
+          </span>
+          <span class="tile-action" data-icon="external"></span>
+        </a>
+
+        <a class="tile" href="https://github.com/kshitizsharma2004" target="_blank" rel="noopener">
+          <span class="tile-icon" data-icon="github"></span>
+          <span class="tile-text">
+            <span class="tile-label">GitHub</span>
+            <span class="tile-value">kshitizsharma2004</span>
+          </span>
+          <span class="tile-action" data-icon="external"></span>
+        </a>
+
+        <a class="tile" href="https://leetcode.com/u/kshitizsharma27/" target="_blank" rel="noopener">
+          <span class="tile-icon" data-icon="code"></span>
+          <span class="tile-text">
+            <span class="tile-label">LeetCode</span>
+            <span class="tile-value">kshitizsharma27</span>
+          </span>
+          <span class="tile-action" data-icon="external"></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Kshitiz Sharma — Bulandshahr, Uttar Pradesh</p>
+  <p>Built with HTML, CSS &amp; JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
